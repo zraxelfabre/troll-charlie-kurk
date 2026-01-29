@@ -21,7 +21,7 @@ public class Wallpaper {
 "@
 
 # URL de l'image (tu dois héberger ton image sur GitHub ou ailleurs)
-$imageUrl = "https://raw.githubusercontent.com/zraxelfabre/troll-charlie-kurk/main/image.jpg"
+$imageUrl = "https://raw.githubusercontent.com/zraxelfabre/troll-charlie-kurk/main/images.jpg"
 
 # Chemin de sauvegarde local
 $savePath = "$env:TEMP\wallpaper_charlie.jpg"
